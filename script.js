@@ -4,12 +4,14 @@ function stringChop(str, size) {
 	l=0
 	while(l<str.length){
 		cur=""
-		for(let r=0;r<str.length;r++){
-			cur+=str.charCodeAt(l)
-			l=r
+		for(let r=0;r<size;r++){
+            if(l<str.length){
+                cur+=str[l]
+                l+=1
+            }
+			
 		}
 		res.push(cur)
-		l=l+1
 	}
 
 	console.log(res)
