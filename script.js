@@ -1,5 +1,8 @@
 function stringChop(str, size) {
   // your code here
+	if(str.length==0){
+		return[""]
+	}
 	let res=[]
 	l=0
 	while(l<str.length){
@@ -14,7 +17,7 @@ function stringChop(str, size) {
 		res.push(cur)
 	}
 
-	console.log(res)
+	return res
 
 }
 
