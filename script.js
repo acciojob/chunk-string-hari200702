@@ -1,8 +1,12 @@
 function stringChop(str, size) {
   // your code here
-	if(str.length==0){
-		return[""]
-	}
+	 if (str === null || str === undefined) {
+        return [];
+    }
+
+    if (str.length === 0) {
+        return [];
+    }
 	let res=[]
 	l=0
 	while(l<str.length){
